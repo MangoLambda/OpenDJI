@@ -19,6 +19,7 @@ Status key: ✅ live-verified on our hardware · ⚠️ third-party / static / p
 |---|---|---|
 | [`core.md`](core.md) | Memories, program/data DMA (CPM registers, speeds, wait loop), core registers, power/IO traps, interrupts and GIC-400 vector table | ⚠️ third-party device |
 | [`isa.md`](isa.md) | Execution model (16-bit cells, line reversal, packets, units, registers), instruction reference with encodings/effects, fixed system encodings, unknown areas | ⚠️ device + encoding |
+| [N3 inequality immediates](n3-inequality.md) | Branch outcomes for six forms with both predicate seeds and matched omissions | **EXTERNAL** · **REPLAY** |
 | [`pitfalls.md`](pitfalls.md) | Store saturation, hidden predicates, no-interlock latency table, hardware-loop rules, packet boundary traps, power/IO and speed | ⚠️ device |
 | [`vector.md`](vector.md) | Two vector units (`vi`/`vo`), setup prologue, loads/stores/arithmetic/complex multiply, `vps0` shift table, vector latencies | ⚠️ device |
 | [`tooling.md`](tooling.md) | Source syntax, line/pack layouts, CLI, encoder coverage, Python API, simulator semantics and coverage | ⚠️ third-party |
