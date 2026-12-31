@@ -4,6 +4,14 @@ Newest first. Status: ✅ live-verified on hardware · ⚠️ static / host-veri
 
 ---
 
+## 2026-12-30
+
+See [30 December 2026](log/2026-12-30.md).
+
+| Finding | Status | Source |
+|---|---|---|
+| N3 comparison constants distinguished by branch markers. | **EXTERNAL** · **REPLAY** | [Six inequality forms](dsp/n3-inequality.md) |
+
 ## 2026-12-29
 
 See [29 December 2026](log/2026-12-29.md).
